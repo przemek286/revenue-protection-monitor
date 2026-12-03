@@ -1,0 +1,68 @@
+{
+    "purpose":  "Publication inventory of public text files; not a plugin release manifest. This manifest is excluded from its own hashed inventory.",
+    "documentation_edition":  "1.0",
+    "reviewed_on":  "2026-12-03",
+    "algorithm":  "sha256",
+    "files":  [
+                  {
+                      "path":  "AGENTS.md",
+                      "bytes":  3663,
+                      "sha256":  "09a480adda8e02e07d56d07b5c564b9350d12e12c54b8d6e11773acb9e4ab097"
+                  },
+                  {
+                      "path":  "capabilities.md",
+                      "bytes":  3281,
+                      "sha256":  "3310997de7c5070ad4ebba7263f15608b1c056acd2217d51e4950f8b8bbe8be5"
+                  },
+                  {
+                      "path":  "guides/agency-faq.md",
+                      "bytes":  6406,
+                      "sha256":  "e6f266ad9ffd862d9ad701f5f3b4f67f1264ce6158ae233708fb12ec41b33141"
+                  },
+                  {
+                      "path":  "guides/alerts-operations.md",
+                      "bytes":  4892,
+                      "sha256":  "c7e91ec932ba574285fad208014276431f97486096a721ee9f1dbc52e281c215"
+                  },
+                  {
+                      "path":  "guides/backup-recovery.md",
+                      "bytes":  5529,
+                      "sha256":  "16ce89581cd61089cb18949d23ae501e28849c7c47dc4bd14f5cb0014a429be6"
+                  },
+                  {
+                      "path":  "guides/checkout-incidents.md",
+                      "bytes":  7015,
+                      "sha256":  "a2714a4407fd6fba02b52a4158a5083fa50e970556ce0c764369d99a58a636ee"
+                  },
+                  {
+                      "path":  "guides/getting-started.md",
+                      "bytes":  5153,
+                      "sha256":  "7aed0a9d0a976965354befd7f3c45b9eaf25edd5adc4b7e6058329c11bf52763"
+                  },
+                  {
+                      "path":  "guides/przewodnik-pl.md",
+                      "bytes":  12994,
+                      "sha256":  "c183f95813019195e33e1c60d2f62cae52a7b273b34b90a060fb40e619158eaa"
+                  },
+                  {
+                      "path":  "guides/technical-seo.md",
+                      "bytes":  5314,
+                      "sha256":  "933a722ae7cbf70e50e660b7c7d1bdd1f93f92dbb66fe276417b8289933e1934"
+                  },
+                  {
+                      "path":  "llms.txt",
+                      "bytes":  2653,
+                      "sha256":  "c28548a3f5de578bbac24015737c3483381b66e7bef5f9981aed0765451fae33"
+                  },
+                  {
+                      "path":  "product-facts.json",
+                      "bytes":  3059,
+                      "sha256":  "99fb9a9076b8f0198cb643367aaec6d015a1611dff6b200086eba506afeecc48"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  3679,
+                      "sha256":  "986a006137c2432bbf278db48528055a9da7c2a07189e83bb748e3e8e476ed57"
+                  }
+              ]
+}
